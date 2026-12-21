@@ -47,3 +47,8 @@ Educational use only.
 **Author:** Mahmoud Hamed
 **LinkedIn:** [mahmoud-hamed22](https://www.linkedin.com/in/mahmoud-hamed22)
 **University:** Menoufia University - BSc Computers & Information (2027)
+
+## Demo video
+
+- [🔥I recently built a complete cybersecurity home lab to simulate real-world attacks and test how Wazuh SIEM can detect and respond automatically.](https://www.linkedin.com/feed/update/urn:li:activity:7379873266275885056/)
+
